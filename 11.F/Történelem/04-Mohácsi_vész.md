@@ -127,3 +127,15 @@
 - **Merkantilizmus** *iparfejlesztés*
 	- Bányászat
 	- Magyar vármegyék ipara
+- **1621**: mikolsburgi béke *(Bethlen)*
+	- Bécsi béke megerösítése
+### I. Rákóczi György fejedelem
+- Bethlen politikájának folytatása
+- **1645**: linzi béke *(I. Rákóczi)*
+	- Bécsi béke megerösítése
+	- Jobbágyokra kiterjesztés a szabad vallásgyakorlás
+- Erdély aranykorának vége
+- Virágzó fejedelmi udvar *Gyulafehérvár*
+- Egyetemalapítás *Sárospatak*
+- **Peregrináció**: diákok külföldi egyetemjárása
+- **Apáczai Csere János**: első enciklopédia
