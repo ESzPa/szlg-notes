@@ -34,4 +34,8 @@
 	- Gótikus *reformáció*
 	- Barokk *ellenreformáció*
 - Iskolaalapítások, egyetemalapítások *olvasóközönség megteremtése*
-- Bibliafordítások
+- Bibliafordítások *anyanyelvű irodalom*
+- Károli Gáspár *(református)*
+- Káldi György *(katolikus)*
+- **Pázmány Péter** *(1635)*
+	- Nagyszombaton egyetem *utódja ELTE, Pázmány*
