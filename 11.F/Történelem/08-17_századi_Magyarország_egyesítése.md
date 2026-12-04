@@ -26,3 +26,23 @@
 - Zrínyi meghal vadászbalesetben *1664*
 - Összeesküvés a király ellen: lebuknak; meghalnak
 - Lipót bevezeti az abszolutizmust *1671-1681*
+## Thököly Imre
+- Thököly felkelés
+- 4 darabra szakad az ország *(+ Thököly Imre Fejedelemsége)*
+- Sikeres felkelés *(Önálló török vazallus)*
+- Lipót országgyűlést hív *(abszolutizmus vége)*, megállapodik a rendekkel *(labancok)*
+## Török kiűzése Magyarországról
+- 1683-1699
+- **Oka**: törökök rossz helyzetértékelése *(török támadás, mivel "a Habsburgok gyengék")*
+- **1683**: Bécs ostroma
+- Törökök majdnem elfoglalják Bécset
+- **Szobieski János és a lengyel lovasság:** Bécs segítségére jönnek és leverik a törököket
+- **1683:** Lengyel és Császári hadsereg Párkánynál megint leveri a törököket *(elfoglalják Esztergomot, megnyílik az út Buda felé)*
+- Lipót hajlik a békére a törökkel
+- **XI. Ince**: keresztes hadjárat a török ellen *(pápa)*
+- **Szent Liga**: törökök elleni szövetség *(Habsburgok, Lengyelek, Velence)*
+	- Más országok pénzt küldenek
+- 10 éves Habsburg-Francia béke *(pápai nyomásra)*
+- **1684**: Thökölyt elfogják a törökök és felajánlják a Habsburgoknak békéért *(nem sikerül)*
+- Thököly fejedelemsége összeomlik, törökök visszafoglalják *(kivéve 1 várat, Zrínyi Ilona által védett Munkács várát)*
+- **1686:** Habsburgok általi Buda ostroma *(sikeres)*, megint megverik a török sereget
