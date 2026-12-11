@@ -1,0 +1,17 @@
+# Spanyol trónért
+- **I. Lipót**
+	- Habsburgok
+	- NRCS államai *(bajorok)*
+	- Labancok *reguláris hadsereg, kevesebben vannak, magas harcérték*
+- **Másik**
+	- Franciaország
+	- Spanyolország
+	- Rákóczi szövetségest keres XIV. Lajosnál 
+	- Kurucok *irreguláris hadsereg, többen vannak, alacsony harcérték*
+- **1705**: ország nagy része Rákóczi fennhatóság alá kerül *rövid ideig*
+- Várak a labancok kezén maradnak
+- Rendi jogok visszaállítása
+- Önálló erdélyi fejedelemség *Rákóczival az élén*
+- Kezdetben kuruc győzelmek
+- **1704**: Höchstadt *francia vereség*
+- Kuruc országgyűlések *(országos gyűlés)*
